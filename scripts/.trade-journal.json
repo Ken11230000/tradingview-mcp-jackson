@@ -2903,8 +2903,8 @@
     "maxSincePick": 178.7,
     "minSincePick": 157.72,
     "status": "ACTIVE",
-    "daysActive": 51,
-    "lastUpdated": "2026-12-24"
+    "daysActive": 52,
+    "lastUpdated": "2026-12-25"
   },
   {
     "symbol": "MRNA",
@@ -2920,8 +2920,8 @@
     "maxSincePick": 250.86,
     "minSincePick": 250.86,
     "status": "ACTIVE",
-    "daysActive": 0,
-    "lastUpdated": "2026-12-24"
+    "daysActive": 2,
+    "lastUpdated": "2026-12-25"
   },
   {
     "symbol": "PANW",
@@ -2937,8 +2937,8 @@
     "maxSincePick": 500.95,
     "minSincePick": 500.95,
     "status": "ACTIVE",
-    "daysActive": 0,
-    "lastUpdated": "2026-12-24"
+    "daysActive": 2,
+    "lastUpdated": "2026-12-25"
   },
   {
     "symbol": "FTNT",
@@ -2954,8 +2954,8 @@
     "maxSincePick": 202.14,
     "minSincePick": 202.14,
     "status": "ACTIVE",
-    "daysActive": 0,
-    "lastUpdated": "2026-12-24"
+    "daysActive": 2,
+    "lastUpdated": "2026-12-25"
   },
   {
     "symbol": "CRWD",
@@ -2971,8 +2971,8 @@
     "maxSincePick": 259.64,
     "minSincePick": 259.64,
     "status": "ACTIVE",
-    "daysActive": 0,
-    "lastUpdated": "2026-12-24"
+    "daysActive": 2,
+    "lastUpdated": "2026-12-25"
   },
   {
     "symbol": "ANET",
@@ -2988,7 +2988,7 @@
     "maxSincePick": 234.54,
     "minSincePick": 234.54,
     "status": "ACTIVE",
-    "daysActive": 0,
-    "lastUpdated": "2026-12-24"
+    "daysActive": 2,
+    "lastUpdated": "2026-12-25"
   }
 ]
