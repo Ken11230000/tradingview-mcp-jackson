@@ -2899,12 +2899,12 @@
     "rs": 65,
     "score": 56,
     "action": "STRONG",
-    "currentPrice": 162.17,
+    "currentPrice": 161.975,
     "maxSincePick": 178.7,
     "minSincePick": 157.72,
     "status": "ACTIVE",
-    "daysActive": 55,
-    "lastUpdated": "2026-12-28"
+    "daysActive": 56,
+    "lastUpdated": "2026-12-29"
   },
   {
     "symbol": "MRNA",
@@ -2916,12 +2916,12 @@
     "rs": 672,
     "score": 43,
     "action": "WATCH",
-    "currentPrice": 234.82,
+    "currentPrice": 250.8,
     "maxSincePick": 250.86,
     "minSincePick": 234.82,
     "status": "ACTIVE",
-    "daysActive": 5,
-    "lastUpdated": "2026-12-28"
+    "daysActive": 6,
+    "lastUpdated": "2026-12-29"
   },
   {
     "symbol": "PANW",
@@ -2933,12 +2933,12 @@
     "rs": 160,
     "score": 64,
     "action": "STRONG",
-    "currentPrice": 500.11,
-    "maxSincePick": 500.95,
+    "currentPrice": 507.07,
+    "maxSincePick": 507.07,
     "minSincePick": 500.11,
     "status": "ACTIVE",
-    "daysActive": 5,
-    "lastUpdated": "2026-12-28"
+    "daysActive": 6,
+    "lastUpdated": "2026-12-29"
   },
   {
     "symbol": "FTNT",
@@ -2950,12 +2950,12 @@
     "rs": 143,
     "score": 66,
     "action": "STRONG",
-    "currentPrice": 202.79,
-    "maxSincePick": 202.79,
+    "currentPrice": 207.345,
+    "maxSincePick": 207.345,
     "minSincePick": 202.14,
     "status": "ACTIVE",
-    "daysActive": 5,
-    "lastUpdated": "2026-12-28"
+    "daysActive": 6,
+    "lastUpdated": "2026-12-29"
   },
   {
     "symbol": "CRWD",
@@ -2967,12 +2967,12 @@
     "rs": 110,
     "score": 43,
     "action": "WATCH",
-    "currentPrice": 259.28,
-    "maxSincePick": 259.64,
+    "currentPrice": 262.31,
+    "maxSincePick": 262.31,
     "minSincePick": 259.28,
     "status": "ACTIVE",
-    "daysActive": 5,
-    "lastUpdated": "2026-12-28"
+    "daysActive": 6,
+    "lastUpdated": "2026-12-29"
   },
   {
     "symbol": "ANET",
@@ -2984,12 +2984,12 @@
     "rs": 71,
     "score": 67,
     "action": "STRONG",
-    "currentPrice": 234.69,
+    "currentPrice": 233.54,
     "maxSincePick": 234.69,
-    "minSincePick": 234.54,
+    "minSincePick": 233.54,
     "status": "ACTIVE",
-    "daysActive": 5,
-    "lastUpdated": "2026-12-28"
+    "daysActive": 6,
+    "lastUpdated": "2026-12-29"
   },
   {
     "symbol": "VLO",
@@ -3001,11 +3001,11 @@
     "rs": 116,
     "score": 41,
     "action": "WATCH",
-    "currentPrice": 366.07,
-    "maxSincePick": 366.07,
+    "currentPrice": 377.06,
+    "maxSincePick": 377.06,
     "minSincePick": 366.07,
     "status": "ACTIVE",
-    "daysActive": 0,
-    "lastUpdated": "2026-12-28"
+    "daysActive": 2,
+    "lastUpdated": "2026-12-29"
   }
 ]
